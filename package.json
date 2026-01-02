@@ -1,0 +1,18 @@
+{
+  "name": "nft-marketplace-homework",
+  "version": "1.0.0",
+  "description": "NFT Marketplace with auction functionality",
+  "scripts": {
+    "deploy": "hardhat run scripts/deploy.js --network sepolia",
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1"
+  }
+}
